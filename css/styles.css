@@ -50,8 +50,18 @@
   --shadow-art: 0 16px 50px #00000080;
 }
 
+/* ---------- Cursor rosado suave ---------- */
+:root {
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M3 2v17l4.5-4.2 2.9 6.4 2.8-1.2-2.8-6.2 6.1-.2z' fill='%23f7b8d4' stroke='%23d9829f' stroke-width='1.4' stroke-linejoin='round'/%3E%3C/svg%3E") 3 2, auto;
+  --cursor-hand: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M9 2.5c1 0 1.8.8 1.8 1.8V11h.4V9.6c0-1 .8-1.7 1.7-1.7s1.7.8 1.7 1.7V11h.4v-.6c0-.9.8-1.6 1.7-1.6s1.7.7 1.7 1.6V12h.2c0-.8.7-1.4 1.5-1.4s1.5.6 1.5 1.4v4.6c0 3.4-2.6 5.9-5.9 5.9h-2.3c-1.9 0-3.2-.8-4.3-2.2L4.6 15c-.6-.8-.4-1.9.4-2.4.7-.5 1.7-.3 2.3.3l.9 1V4.3c0-1 .8-1.8 1.8-1.8z' fill='%23f7b8d4' stroke='%23d9829f' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E") 9 3, pointer;
+}
+
 /* ---------- Base ---------- */
 * { box-sizing: border-box; }
+html, label, input[type=range] { cursor: var(--cursor); }
+button, select, .upload, .point, input[type=color], .signature a { cursor: var(--cursor-hand); }
+button:disabled { cursor: var(--cursor); }
+input[type=number] { caret-color: #e58fb4; }
 
 body {
   margin: 0;
@@ -70,12 +80,11 @@ button, select {
   border-radius: 11px;
   padding: 10px 13px;
   font-weight: 500;
-  cursor: pointer;
   transition: background .15s, transform .15s;
 }
 button:hover { background: var(--hover); }
 button:active { transform: scale(.97); }
-button:disabled { opacity: .35; cursor: default; }
+button:disabled { opacity: .35; }
 
 button.primary {
   background: var(--primary);
@@ -164,7 +173,6 @@ input[type=range] {
   margin: 14px 0 6px;
   background: var(--track);
   border-radius: 10px;
-  cursor: pointer;
 }
 input[type=range]::-webkit-slider-thumb {
   appearance: none;
@@ -193,7 +201,6 @@ input[type=range]::-moz-range-thumb {
   margin-top: 12px;
   padding: 14px;
   text-align: center;
-  cursor: pointer;
   color: var(--ink-soft);
   background: var(--surface-2);
   border: 1px dashed var(--dashed);
@@ -210,7 +217,6 @@ input[type=range]::-moz-range-thumb {
   padding: 0;
   border: 0;
   background: none;
-  cursor: pointer;
 }
 .sw input::-webkit-color-swatch-wrapper { padding: 0; }
 .sw input::-webkit-color-swatch { border: 1px solid #0001; border-radius: 13px; }
@@ -293,7 +299,6 @@ canvas {
   box-shadow: 0 0 0 1px #222;
   pointer-events: auto;
   touch-action: none;
-  cursor: grab;
 }
 
 .foot {
