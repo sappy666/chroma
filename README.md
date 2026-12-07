@@ -1,15 +1,15 @@
 <div align="center">
 
 ```
-              ✦                         ˚        ✧
-       ✧            .      ⋆                          .
-   ˚        ██████ ██   ██ ██████   ██████  ███    ███  █████      ⋆
-            ██     ██   ██ ██   ██ ██    ██ ████  ████ ██   ██
-     ⋆      ██     ███████ ██████  ██    ██ ██ ████ ██ ███████   ✦
-            ██     ██   ██ ██   ██ ██    ██ ██  ██  ██ ██   ██
-  ✧         ██████ ██   ██ ██   ██  ██████  ██      ██ ██   ██       ˚
-        .        ⋆           ✦  gradient studio  ✦           ⋆
-     ˚                 ✧                              .          ✧
+        .                    +                       .        *
+   *        .   ____ _   _ ____   ___  __  __    _      .
+      .        / ___| | | |  _ \ / _ \|  \/  |  / \        '
+  -=*=-       | |   | |_| | |_) | | | | |\/| | / _ \     -=*=-
+    '         | |___|  _  |  _ <| |_| | |  | |/ ___ \      .
+       +       \____|_| |_|_| \_\\___/|_|  |_/_/   \_\  +
+   .                                                          .
+         *    . +   g r a d i e n t   s t u d i o   + .   *
+     '                   .                  '            +
 ```
 
 ### ✦ Fondos etéreos, texturas y destellos — directo en tu navegador ✧
@@ -78,7 +78,7 @@ python tools/build-assets.py
 <div align="center">
 
 ```
-  ✧ ˚ ⋆ .  hecho con luz y grano por  . ⋆ ˚ ✧
+  * . + '  hecho con luz y grano por  ' + . *
 ```
 
 **[@sappy.error](https://www.instagram.com/sappy.error/)** · [Behance](https://www.behance.net/macarenaramdohr) · [LinkedIn](https://www.linkedin.com/in/mramdohr/) · [Portafolio](https://portafolio-mramdohr.vercel.app/)
